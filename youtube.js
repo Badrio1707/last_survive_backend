@@ -83,7 +83,7 @@ export async function readLiveChat(chatId, io) {
     // =========================
     // JOIN
     // =========================
-    if (text === "!join") {
+    if (text === "join") {
       if (!canUseCommand(name, 5000)) return;
 
       io.emit("spawn_player", {
@@ -97,7 +97,7 @@ export async function readLiveChat(chatId, io) {
     // =========================
     // CHAOS MODE
     // =========================
-    if (text === "!chaos") {
+    if (text === "chaos") {
       if (chaosCooldown) return;
 
       chaosCooldown = true;
@@ -114,7 +114,7 @@ export async function readLiveChat(chatId, io) {
     // =========================
     // JUMP ALL
     // =========================
-    if (text === "!jump") {
+    if (text === "jump") {
       if (jumpCooldown) return;
 
       jumpCooldown = true;
